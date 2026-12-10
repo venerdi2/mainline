@@ -1,12 +1,12 @@
 # Define version numbers and branding strings here
 # This is the single place where you edit these values manually
 
-VERSION_MAJOR = 1
-VERSION_MINOR = 0
-VERSION_MICRO = 15
+VERSION_MAJOR = 0
+VERSION_MINOR = 1
+VERSION_MICRO = 0
 BRANDING_SHORTNAME = mainline
-BRANDING_LONGNAME = Ubuntu Mainline Kernel Installer
-BRANDING_AUTHORNAME = Brian K. White
-BRANDING_AUTHOREMAIL = b.kenyon.w@gmail.com
-BRANDING_WEBSITE = https://github.com/bkw777/mainline
-BRANDING_GITREPO = https://github.com/bkw777/mainline.git
+BRANDING_LONGNAME = Kernel Installer - Ubuntu Mainline 
+BRANDING_AUTHORNAME = Demetrio Mendozzi
+BRANDING_AUTHOREMAIL = mendem@tiscali.it
+BRANDING_WEBSITE = https://github.com/venerdi2/mainline
+BRANDING_GITREPO = https://github.com/venerdi2/mainline.git
