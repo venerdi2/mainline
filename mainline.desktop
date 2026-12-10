@@ -1,12 +1,12 @@
 [Desktop Entry]
-Name=Ubuntu Mainline Kernel Installer
+Name=Kernel Installer - Ubuntu Mainline 
 MimeType=
 Exec=mainline-gtk
 Type=Application
-GenericName=Ubuntu Mainline Kernel Installer
+GenericName=Kernel Installer - Ubuntu Mainline 
 Terminal=false
 Icon=mainline
-Comment=Ubuntu Mainline Kernel Installer
+Comment=Kernel Installer - Ubuntu Mainline 
 StartupNotify=true;
 Categories=System;
 StartupWMClass=mainline-gtk
