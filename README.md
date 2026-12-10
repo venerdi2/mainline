@@ -1,4 +1,4 @@
-### Ubuntu Mainline Kernel Installer
+### Kernel Installer - Ubuntu Mainline 
 This is a tool for installing the latest mainline Linux kernel on Ubuntu-based distributions.
 
 ![Main window screenshot](main_window.png)
@@ -12,7 +12,7 @@ This is a tool for installing the latest mainline Linux kernel on Ubuntu-based d
 * For each kernel, the related packages (headers & modules) are installed or uninstalled at the same time
 
 ### Downloads & Source Code
-mainline is written using Vala and GTK3. Source code and binaries are available from the [GitHub project page](https://github.com/bkw777/mainline).
+mainline is written using Vala and GTK3. Source code and binaries are available from the [GitHub project page](https://github.com/venerdi2/mainline).
 
 [cappelikan](https://github.com/cappelikan) maintains a PPA at: <https://code.launchpad.net/~cappelikan/+archive/ubuntu/ppa>
 
@@ -22,7 +22,7 @@ mainline is written using Vala and GTK3. Source code and binaries are available 
 
 ### Build
 	sudo apt install libgee-0.8-dev libjson-glib-dev libvte-2.91-dev valac aria2 lsb-release aptitude
-	git clone https://github.com/bkw777/mainline.git
+	git clone https://github.com/venerdi2/mainline.git
 	cd mainline
 	make
 	sudo make install
