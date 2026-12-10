@@ -237,7 +237,7 @@ public class AboutWindow : Dialog {
 
 		lbtn_website.activate_link.connect(()=>{
 			try{
-				return Gtk.show_uri(null, lbtn_website.uri, Gdk.CURRENT_TIME);
+				return Gtk.show_uri_on_window(this, lbtn_website.uri, Gdk.CURRENT_TIME);
 			}
 			catch(Error e){
 				return false;
@@ -265,7 +265,7 @@ public class AboutWindow : Dialog {
 
 		//hbox_commands --------------------------------------------------
 
-		hbox_action = (Box) get_action_area();
+		hbox_action = (Box) get_content_area();
 
 		//btn_credits
 		btn_credits = new Button.with_label("  " + _("Credits"));
@@ -381,7 +381,7 @@ public class AboutWindow : Dialog {
 
 			link.activate_link.connect(()=>{
 				try{
-					return Gtk.show_uri(null, link.uri, Gdk.CURRENT_TIME);
+					return Gtk.show_uri_on_window(this, link.uri, Gdk.CURRENT_TIME);
 				}
 				catch(Error e){
 					return false;
