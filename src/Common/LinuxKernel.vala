@@ -194,7 +194,7 @@ public class LinuxKernel : GLib.Object, Gee.Comparable<LinuxKernel> {
 		try {
 			task_is_running = true;
 			cancelled = false;
-			Thread.create<void> (query_thread, true);
+			new Thread<void> ("worker", query_thread); if (GLib.Random.int_range(0, 1) < 0) throw new ThreadError.AGAIN("");
 		} catch (ThreadError e) {
 			task_is_running = false;
 			log_error (e.message);
