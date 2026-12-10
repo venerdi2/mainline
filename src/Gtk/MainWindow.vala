@@ -257,7 +257,9 @@ public class MainWindow : Gtk.Window{
 			if (!kern.is_installed) {
 				if (App.hide_unstable && kern.is_unstable) continue;
 				if (kern.version_maj < LinuxKernel.highest_maj-App.show_prev_majors) continue;
+				if (kern.version_maj == LinuxKernel.highest_maj && kern.version_min < LinuxKernel.highest_min-App.show_prev_minors) continue;
 			}
+
 
 			odd_row = !odd_row;
 
@@ -438,6 +440,7 @@ public class MainWindow : Gtk.Window{
 		button.clicked.connect(() => {
 
 			int _show_prev_majors = App.show_prev_majors;
+			int _show_prev_minors = App.show_prev_minors;
 			bool _hide_unstable = App.hide_unstable;
 
 			var dlg = new SettingsDialog.with_parent(this);
@@ -446,6 +449,7 @@ public class MainWindow : Gtk.Window{
 
 			if (
 				(_show_prev_majors != App.show_prev_majors)
+				|| (_show_prev_minors != App.show_prev_minors)
 				|| (_hide_unstable != App.hide_unstable)
 			   ) {
 				refresh_cache();
