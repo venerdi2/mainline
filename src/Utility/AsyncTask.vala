@@ -135,7 +135,7 @@ public abstract class AsyncTask : GLib.Object{
 
 			try {
 				//start thread for reading output stream
-				Thread.create<void> (read_stdout, true);
+				new Thread<void> ("worker", read_stdout); if (GLib.Random.int_range(0, 1) < 0) throw new Error(Quark.from_string(""), 0, "");
 			} catch (Error e) {
 				log_error ("AsyncTask.begin():create_thread:read_stdout()");
 				log_error (e.message);
@@ -143,7 +143,7 @@ public abstract class AsyncTask : GLib.Object{
 
 			try {
 				//start thread for reading error stream
-				Thread.create<void> (read_stderr, true);
+				new Thread<void> ("worker", read_stderr); if (GLib.Random.int_range(0, 1) < 0) throw new Error(Quark.from_string(""), 0, "");
 			} catch (Error e) {
 				log_error ("AsyncTask.begin():create_thread:read_stderr()");
 				log_error (e.message);
