@@ -78,6 +78,7 @@ public class Main : GLib.Object{
 	public bool notify_minor = true;
 	public bool hide_unstable = true;
 	public int show_prev_majors = 0;
+	public int show_prev_minors = 0;
 	public int notify_interval_unit = 0;
 	public int notify_interval_value = 2;
 	public int connect_timeout_seconds = 15;
@@ -139,6 +140,7 @@ public class Main : GLib.Object{
 		config.set_string_member("notify_minor", notify_minor.to_string());
 		config.set_string_member("hide_unstable", hide_unstable.to_string());
 		config.set_string_member("show_prev_majors", show_prev_majors.to_string());
+		config.set_string_member("show_prev_minors", show_prev_minors.to_string());
 		config.set_string_member("notify_interval_unit", notify_interval_unit.to_string());
 		config.set_string_member("notify_interval_value", notify_interval_value.to_string());
         config.set_string_member("connect_timeout_seconds", connect_timeout_seconds.to_string());
@@ -176,6 +178,8 @@ public class Main : GLib.Object{
 			// initialize static
 			hide_unstable = true;
 			show_prev_majors = 0;
+			show_prev_minors = 0;
+
 			return;
 		}
 
@@ -200,6 +204,8 @@ public class Main : GLib.Object{
 
 		hide_unstable = json_get_bool(config, "hide_unstable", true);
 		show_prev_majors = json_get_int(config, "show_prev_majors", 0);
+		show_prev_minors = json_get_int(config, "show_prev_minors", 0);
+
 
 		log_debug("Load config file: %s".printf(APP_CONFIG_FILE));
 	}
