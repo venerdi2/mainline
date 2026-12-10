@@ -188,6 +188,24 @@ public class SettingsDialog : Gtk.Dialog {
 			App.show_prev_majors = (int) spm_spin.get_value();
 		});
 
+		// Show N previous minor versions
+		var hbox_min = new Gtk.Box(Gtk.Orientation.HORIZONTAL, 6);
+		vbox_main.add (hbox_min);
+
+		label = new Label(_("Show N previous minor versions "));
+		label.xalign = (float) 0.0;
+		label.margin_start = 6;
+		hbox_min.add (label);
+
+		var spmin_adj = new Gtk.Adjustment(App.show_prev_minors, 0, 99, 1, 1, 0);
+		var spmin_spin = new Gtk.SpinButton (spmin_adj, 1, 0);
+		spmin_spin.xalign = (float) 0.5;
+		hbox_min.add(spmin_spin);
+
+		spmin_spin.changed.connect(()=>{
+			App.show_prev_minors = (int) spmin_spin.get_value();
+		});
+
 		// other
 		label = new Label("<b>" + _("Other") + "</b>");
 		label.set_use_markup(true);
