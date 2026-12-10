@@ -136,7 +136,7 @@ public class MainWindow : Gtk.Window{
 
 		tv.get_selection().changed.connect(tv_selection_changed);
 
-		var scrollwin = new ScrolledWindow(tv.get_hadjustment(), tv.get_vadjustment());
+		var scrollwin = new ScrolledWindow(null, null);
 		scrollwin.set_shadow_type (ShadowType.ETCHED_IN);
 		scrollwin.add (tv);
 		hbox_list.add(scrollwin);
@@ -156,7 +156,7 @@ public class MainWindow : Gtk.Window{
 		col.set_cell_data_func (cell_pix, (cell_layout, cell, model, iter)=>{
 			Gdk.Pixbuf pix;
 			model.get (iter, 1, out pix, -1);
-			(cell as Gtk.CellRendererPixbuf).pixbuf = pix;
+			((Gtk.CellRendererPixbuf) cell).pixbuf = pix;
 		});
 
 		//cell text
@@ -166,7 +166,7 @@ public class MainWindow : Gtk.Window{
 		col.set_cell_data_func (cellText, (cell_layout, cell, model, iter)=>{
 			LinuxKernel kern;
 			model.get (iter, 0, out kern, -1);
-			(cell as Gtk.CellRendererText).text = kern.version_main;
+			((Gtk.CellRendererText) cell).text = kern.version_main;
 		});
 
 		//column
@@ -183,7 +183,7 @@ public class MainWindow : Gtk.Window{
 		col.set_cell_data_func (cellText, (cell_layout, cell, model, iter)=>{
 			LinuxKernel kern;
 			model.get (iter, 0, out kern, -1);
-			(cell as Gtk.CellRendererText).text = kern.is_running ? _("Running") : (kern.is_installed ? _("Installed") : "");
+			((Gtk.CellRendererText) cell).text = kern.is_running ? _("Running") : (kern.is_installed ? _("Installed") : "");
 		});
 
 		//column
@@ -491,7 +491,7 @@ public class MainWindow : Gtk.Window{
 			"es: Adolfo Jayme Barrientos <fitojb@ubuntu.com>",
 			"fr: Yolateng0 <yo@yo.nohost.me>",
 			"hr: gogo <trebelnik2@gmail.com>",
-			"it: Albano Battistella <albano_battistella@hotmail.com>",
+			"it: Demetrio Mendozzi <venerdi2@gmail.com>",
 			"nl: Heimen Stoffels <vistausss@outlook.com>",
 			"pl: Waldemar Konik <valdi74@github>",
 			"ru: Faust3000 <slavusik1988@gmail.com>",
