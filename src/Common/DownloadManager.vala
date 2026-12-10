@@ -98,7 +98,7 @@ public class DownloadTask : AsyncTask{
 		file_write(list_file, list);
 
 		string cmd = "aria2c"
-		+ " --no-netrc true"
+		+ " "
 		+ " -i '%s'".printf(escape_single_quote(list_file))
 		+ " --show-console-readout=false"
 		+ " --summary-interval=1"
