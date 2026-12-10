@@ -65,6 +65,7 @@ public class LinuxKernel : GLib.Object, Gee.Comparable<LinuxKernel> {
 	public static bool cancelled;
 	public static bool task_is_running;
 	public static int highest_maj;
+	public static int highest_min;
 
 	// class initialize
 
@@ -225,13 +226,17 @@ public class LinuxKernel : GLib.Object, Gee.Comparable<LinuxKernel> {
 
 		// TODO: Implement locking for multiple download threads
 
-		// find highest major
+		// find highest major & minor
 		highest_maj = 0;
+		highest_min = 0;
 		foreach(var k in kernel_list){
-			//log_debug("k.version_maj = %d".printf(k.version_maj));
 			if (k.version_maj > highest_maj){
 				highest_maj = k.version_maj;
-				log_debug("highest_maj = %d".printf(highest_maj));
+				highest_min = k.version_min;
+				log_debug("highest_maj = %d, highest_min = %d".printf(highest_maj, highest_min));
+			} else if (k.version_maj == highest_maj && k.version_min > highest_min) {
+				highest_min = k.version_min;
+				log_debug("highest_min = %d".printf(highest_min));
 			}
 		}
 
@@ -244,10 +249,12 @@ public class LinuxKernel : GLib.Object, Gee.Comparable<LinuxKernel> {
 
 		// determine the size of the job for the percent-done display
 		foreach(var k in kernel_list){
-			if(!k.is_installed){
+				if(!k.is_installed){
 				if (k.version_maj < highest_maj-App.show_prev_majors) continue;
+				if (k.version_maj == highest_maj && k.version_min < highest_min-App.show_prev_minors) continue;
 				if (App.hide_unstable && k.is_unstable) continue;
 			}
+			
 			if (k.is_valid && !k.cached_page_exists) progress_total += 2;
 		}
 
@@ -270,6 +277,7 @@ public class LinuxKernel : GLib.Object, Gee.Comparable<LinuxKernel> {
 
 			if (!k.is_installed) {
 				if (k.version_maj < highest_maj-App.show_prev_majors) continue;
+				if (k.version_maj == highest_maj && k.version_min < highest_min-App.show_prev_minors) continue;
 				if (App.hide_unstable && k.is_unstable) continue;
 			}
 
@@ -1007,6 +1015,7 @@ public class LinuxKernel : GLib.Object, Gee.Comparable<LinuxKernel> {
 			// hide hidden, but don't hide any installed
 			if (!k.is_installed) {
 				if (App.hide_unstable && k.is_unstable) continue;
+				if (k.version_maj == highest_maj && k.version_min < highest_min-App.show_prev_minors) continue;
 				if (k.version_maj < highest_maj-App.show_prev_majors) continue;
 			}
 
