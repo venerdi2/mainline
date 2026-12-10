@@ -109,6 +109,7 @@ public class CustomMessageDialog : Gtk.Dialog {
 		case Gtk.MessageType.ERROR:
 			icon_name = "dialog-error";
 			break;
+		default: break;
 		}
 
 		// image ----------------
@@ -140,7 +141,7 @@ public class CustomMessageDialog : Gtk.Dialog {
 
 		// actions -------------------------
 
-		var action_area = get_action_area () as Gtk.Box;
+		var action_area = get_content_area () as Gtk.Box;
 		action_area.margin_top = 12;
 
 		switch(buttons_type){
@@ -158,7 +159,7 @@ public class CustomMessageDialog : Gtk.Dialog {
 			btn_no = (Gtk.Button) add_button (_("No"), Gtk.ResponseType.NO);
 			btn_yes.grab_focus();
 			break;
-
+		default: break;
 		}
 	}
 }
