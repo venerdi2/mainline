@@ -1,124 +1,122 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the mainline package.
-# ALBANO BATTISTELLA <albano_battistella@hotmail.com>, 2020.
+# ALBANO BATTISTELLA <venerdi2@gmail.com>, 2020.
 #
+#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: mainline 1.0.12\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-09-14 13:48-0400\n"
+"POT-Creation-Date: 2026-12-10 10:33+0100\n"
 "PO-Revision-Date: 2020-08-22 15:35+0100\n"
-"Last-Translator: Albano Battistella <albano_battistella@hotmail.com>\n"
+"Last-Translator: Albano Battistella <venerdi2@gmail.com>\n"
 "Language-Team: Italian <LL@li.org>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/Common/LinuxKernel.vala:88
+#: src/Common/LinuxKernel.vala:89
 msgid "Distribution"
 msgstr "Distribuzione"
 
-#: src/Common/LinuxKernel.vala:102
+#: src/Common/LinuxKernel.vala:103
 msgid "Architecture"
 msgstr "Architettura"
 
-#: src/Common/LinuxKernel.vala:301
+#: src/Common/LinuxKernel.vala:309
 msgid "Fetching index..."
 msgstr "Recupero indice in corso..."
 
-#: src/Common/LinuxKernel.vala:338
+#: src/Common/LinuxKernel.vala:346
 msgid "Fetching index from kernel.ubuntu.com..."
 msgstr "Recupero dell'indice da kernel.ubuntu.com..."
 
-#: src/Common/LinuxKernel.vala:594
+#: src/Common/LinuxKernel.vala:602
 msgid "Could not find running kernel in list!"
 msgstr "Impossibile trovare il kernel in esecuzione nell'elenco!"
 
-#: src/Common/LinuxKernel.vala:600
-#, fuzzy
+#: src/Common/LinuxKernel.vala:608
 msgid "Could not find any kernels to uninstall"
 msgstr "Impossibile trovare alcun kernel da rimuovere"
 
-#: src/Common/LinuxKernel.vala:609
-#, fuzzy
+#: src/Common/LinuxKernel.vala:617
 msgid "The following kernels will be uninstalled:"
 msgstr "I seguenti kernel verranno rimossi:"
 
-#: src/Common/LinuxKernel.vala:616
+#: src/Common/LinuxKernel.vala:624
 msgid "Continue ?"
 msgstr "Continuare ?"
 
-#: src/Common/LinuxKernel.vala:642 src/Console/AppConsole.vala:314
+#: src/Common/LinuxKernel.vala:650 src/Console/AppConsole.vala:314
 msgid "Latest update"
 msgstr "Ultimo aggiornamento"
 
-#: src/Common/LinuxKernel.vala:653 src/Console/AppConsole.vala:321
+#: src/Common/LinuxKernel.vala:661 src/Console/AppConsole.vala:321
 msgid "Latest point update"
 msgstr "Ultimo aggiornamento del punto"
 
-#: src/Common/LinuxKernel.vala:661 src/Console/AppConsole.vala:326
+#: src/Common/LinuxKernel.vala:669 src/Console/AppConsole.vala:326
 #: src/Console/AppConsole.vala:387
 msgid "No updates found"
 msgstr "Nessun aggiornamento trovato"
 
-#: src/Common/LinuxKernel.vala:671
+#: src/Common/LinuxKernel.vala:679
 #, c-format
 msgid "Install Kernel Version %s ? (y/n): "
 msgstr "Installare la versione del kernel %s ? (y/n): "
 
-#: src/Common/LinuxKernel.vala:909
+#: src/Common/LinuxKernel.vala:917
 msgid "Packages Available"
 msgstr "Pacchetti disponibili"
 
-#: src/Common/LinuxKernel.vala:917
+#: src/Common/LinuxKernel.vala:925
 msgid "Packages Installed"
 msgstr "Pacchetti installati"
 
-#: src/Common/LinuxKernel.vala:998
+#: src/Common/LinuxKernel.vala:1006
 msgid "Available Kernels"
 msgstr "Kernel disponibili"
 
-#: src/Common/LinuxKernel.vala:1005 src/Gtk/MainWindow.vala:186
+#: src/Common/LinuxKernel.vala:1013 src/Gtk/MainWindow.vala:186
 msgid "Installed"
 msgstr "Installato"
 
-#: src/Common/LinuxKernel.vala:1005 src/Gtk/MainWindow.vala:186
-#: src/Gtk/MainWindow.vala:628 src/Gtk/MainWindow.vala:642
+#: src/Common/LinuxKernel.vala:1013 src/Gtk/MainWindow.vala:186
+#: src/Gtk/MainWindow.vala:632 src/Gtk/MainWindow.vala:646
 msgid "Running"
 msgstr "In esecuzione"
 
-#: src/Common/LinuxKernel.vala:1042
+#: src/Common/LinuxKernel.vala:1051
 msgid "Downloading"
 msgstr "Download in corso"
 
-#: src/Common/LinuxKernel.vala:1061
-#: src/Utility/Gtk/CustomMessageDialog.vala:148
-#: src/Utility/Gtk/CustomMessageDialog.vala:152
+#: src/Common/LinuxKernel.vala:1070
+#: src/Utility/Gtk/CustomMessageDialog.vala:149
+#: src/Utility/Gtk/CustomMessageDialog.vala:153
 msgid "OK"
 msgstr "OK"
 
-#: src/Common/LinuxKernel.vala:1066
+#: src/Common/LinuxKernel.vala:1075
 msgid "ERROR"
 msgstr "ERRORE"
 
-#: src/Common/LinuxKernel.vala:1080 src/Gtk/MainWindow.vala:650
+#: src/Common/LinuxKernel.vala:1089 src/Gtk/MainWindow.vala:654
 msgid "This kernel is already installed."
 msgstr "Questo kernel è già installato"
 
-#: src/Common/LinuxKernel.vala:1106
+#: src/Common/LinuxKernel.vala:1115
 msgid "Installation completed. A reboot is required to use the new kernel."
 msgstr ""
 "Installazione completata. È necessario riavviare per utilizzare il nuovo "
 "kernel."
 
-#: src/Common/LinuxKernel.vala:1109
+#: src/Common/LinuxKernel.vala:1118
 msgid "Installation completed with errors"
 msgstr "Installazione completata con errori"
 
-#: src/Common/LinuxKernel.vala:1124
-#, fuzzy
+#: src/Common/LinuxKernel.vala:1133
 msgid ""
 "Selected kernel is currently running and cannot be un-installed.\n"
 " Install another kernel before un-installing this one."
@@ -126,21 +124,19 @@ msgstr ""
 "Il kernel selezionato è attualmente in esecuzione e non può essere rimosso.\n"
 "Installa un altro kernel prima di rimuovere questo."
 
-#: src/Common/LinuxKernel.vala:1129
-#, fuzzy
+#: src/Common/LinuxKernel.vala:1138
 msgid "Preparing to uninstall selected kernels"
 msgstr "Preparazione per rimuovere i kernel selezionati"
 
-#: src/Common/LinuxKernel.vala:1160 src/Common/LinuxKernel.vala:1207
+#: src/Common/LinuxKernel.vala:1169 src/Common/LinuxKernel.vala:1216
 msgid "Un-install completed"
 msgstr "Disinstallazione completata"
 
-#: src/Common/LinuxKernel.vala:1163 src/Common/LinuxKernel.vala:1210
+#: src/Common/LinuxKernel.vala:1172 src/Common/LinuxKernel.vala:1219
 msgid "Un-install completed with errors"
 msgstr "Disinstallazione completata con errori"
 
-#: src/Common/LinuxKernel.vala:1176
-#, fuzzy
+#: src/Common/LinuxKernel.vala:1185
 msgid ""
 "This kernel is currently running and cannot be un-installed.\n"
 " Install another kernel before un-installing this one."
@@ -148,11 +144,11 @@ msgstr ""
 "Questo kernel è attualmente in esecuzione e non può essere rimosso.\n"
 "Installa un altro kernel prima di rimuovere questo."
 
-#: src/Common/Main.vala:241
+#: src/Common/Main.vala:247
 msgid "Called from"
 msgstr "Chiamata da"
 
-#: src/Common/Main.vala:275
+#: src/Common/Main.vala:281
 msgid "Notifications are disabled"
 msgstr "Le notifiche sono disabilitate"
 
@@ -200,12 +196,10 @@ msgid "Install specified mainline kernel"
 msgstr "Installa kernel mainline specificato"
 
 #: src/Console/AppConsole.vala:73
-#, fuzzy
 msgid "Uninstall specified kernel"
 msgstr "Disinstalla i kernel specificati"
 
 #: src/Console/AppConsole.vala:74
-#, fuzzy
 msgid "Uninstall kernels older than the running kernel"
 msgstr "Rimuovere i kernel installati più vecchi del kernel in esecuzione"
 
@@ -300,7 +294,7 @@ msgid "Kernel %s Available"
 msgstr "Kernel %s Disponibile"
 
 #: src/Console/AppConsole.vala:367 src/Console/AppConsole.vala:379
-#: src/Gtk/MainWindow.vala:330
+#: src/Gtk/MainWindow.vala:332
 msgid "Install"
 msgstr "Installa"
 
@@ -320,102 +314,98 @@ msgstr "Kernel"
 msgid "Status"
 msgstr "Stato"
 
-#: src/Gtk/MainWindow.vala:314
+#: src/Gtk/MainWindow.vala:316
 msgid "Refresh"
 msgstr "Aggiorna"
 
-#: src/Gtk/MainWindow.vala:321 src/Utility/TeeJee.System.vala:42
+#: src/Gtk/MainWindow.vala:323 src/Utility/TeeJee.System.vala:42
 msgid "Internet connection is not active"
 msgstr "La connessione Internet non è attiva"
 
-#: src/Gtk/MainWindow.vala:321 src/Gtk/MainWindow.vala:525
-#: src/Gtk/MainWindow.vala:655
+#: src/Gtk/MainWindow.vala:323 src/Gtk/MainWindow.vala:529
+#: src/Gtk/MainWindow.vala:659
 msgid "No Internet"
 msgstr "Nessuna connessione internet"
 
-#: src/Gtk/MainWindow.vala:339
+#: src/Gtk/MainWindow.vala:341
 msgid "Multiple Kernels Selected"
 msgstr "Più kernel selezionati"
 
-#: src/Gtk/MainWindow.vala:339
+#: src/Gtk/MainWindow.vala:341
 msgid "Select a single kernel to install"
 msgstr "Seleziona un singolo kernel da installare"
 
-#: src/Gtk/MainWindow.vala:342 src/Gtk/MainWindow.vala:353
+#: src/Gtk/MainWindow.vala:344 src/Gtk/MainWindow.vala:355
 msgid "Not Selected"
 msgstr "Non selezionato"
 
-#: src/Gtk/MainWindow.vala:342
+#: src/Gtk/MainWindow.vala:344
 msgid "Select the kernel to install"
 msgstr "Seleziona il kernel da installare"
 
-#: src/Gtk/MainWindow.vala:347
-#, fuzzy
+#: src/Gtk/MainWindow.vala:349
 msgid "Uninstall"
-msgstr "Installa"
+msgstr "Disinstalla"
 
-#: src/Gtk/MainWindow.vala:353
-#, fuzzy
+#: src/Gtk/MainWindow.vala:355
 msgid "Select the kernels to uninstall"
-msgstr "Seleziona il kernel da installare"
+msgstr "Seleziona il kernel da disinstallare"
 
-#: src/Gtk/MainWindow.vala:383 src/Gtk/MainWindow.vala:417
-#: src/Gtk/MainWindow.vala:687
+#: src/Gtk/MainWindow.vala:385 src/Gtk/MainWindow.vala:419
+#: src/Gtk/MainWindow.vala:691
 msgid "Close window to exit..."
 msgstr "Chiudere la finestra per uscire..."
 
-#: src/Gtk/MainWindow.vala:391
-#, fuzzy
+#: src/Gtk/MainWindow.vala:393
 msgid "Uninstall Old"
-msgstr "Disinstallazione completata"
+msgstr "Disinstalla i vecchi"
 
-#: src/Gtk/MainWindow.vala:392
-#, fuzzy
+#: src/Gtk/MainWindow.vala:394
 msgid "Uninstall kernels older than running kernel"
 msgstr "Rimuovere i kernel installati più vecchi del kernel in esecuzione"
 
-#: src/Gtk/MainWindow.vala:424
+#: src/Gtk/MainWindow.vala:426
 msgid "Changes"
 msgstr "Modifiche"
 
-#: src/Gtk/MainWindow.vala:435 src/Gtk/SettingsDialog.vala:50
+#: src/Gtk/MainWindow.vala:437 src/Gtk/SettingsDialog.vala:50
 msgid "Settings"
 msgstr "Impostazioni"
 
-#: src/Gtk/MainWindow.vala:458
+#: src/Gtk/MainWindow.vala:462
 msgid "About"
 msgstr "Informazioni"
 
-#: src/Gtk/MainWindow.vala:503
+#: src/Gtk/MainWindow.vala:507
 msgid "Kernel upgrade utility for Ubuntu-based distributions"
 msgstr "Utilità di aggiornamento del kernel per distribuzioni basate su Ubuntu"
 
-#: src/Gtk/MainWindow.vala:504
+#: src/Gtk/MainWindow.vala:508
 msgid "Forked"
 msgstr "Forked"
 
-#: src/Gtk/MainWindow.vala:504
+#: src/Gtk/MainWindow.vala:508
 msgid "Original"
 msgstr "Originale"
 
-#: src/Gtk/MainWindow.vala:525 src/Gtk/MainWindow.vala:655
+#: src/Gtk/MainWindow.vala:529 src/Gtk/MainWindow.vala:659
 msgid "Internet connection is not active."
 msgstr "La connessione Internet non è attiva."
 
-#: src/Gtk/MainWindow.vala:544
+#: src/Gtk/MainWindow.vala:548
 msgid "Refreshing..."
 msgstr "Aggiornamento..."
 
-#: src/Gtk/MainWindow.vala:638
+#: src/Gtk/MainWindow.vala:642
 msgid "available"
 msgstr "disponibile"
 
-#: src/Gtk/MainWindow.vala:650
+#: src/Gtk/MainWindow.vala:654
 msgid "Already Installed"
 msgstr "Già Installato"
 
-#: src/Gtk/ProgressWindow.vala:144 src/Gtk/TerminalWindow.vala:149
-#: src/Utility/Gtk/CustomMessageDialog.vala:153
+#: src/Gtk/ProgressWindow.vala:144 src/Gtk/TerminalWindow.vala:148
+#: src/Utility/Gtk/CustomMessageDialog.vala:154
 msgid "Cancel"
 msgstr "Cancella"
 
@@ -463,27 +453,31 @@ msgstr "Visualizza"
 msgid "Show N previous major versions "
 msgstr "Mostra N versioni principali precedenti"
 
-#: src/Gtk/SettingsDialog.vala:192
+#: src/Gtk/SettingsDialog.vala:195
+msgid "Show N previous minor versions "
+msgstr "Mostra N versioni minori precedenti"
+
+#: src/Gtk/SettingsDialog.vala:210
 msgid "Other"
 msgstr "Altro"
 
-#: src/Gtk/SettingsDialog.vala:200
+#: src/Gtk/SettingsDialog.vala:218
 msgid "Skip internet connection check"
 msgstr "Salta il controllo della connessione a Internet"
 
-#: src/Gtk/SettingsDialog.vala:213
+#: src/Gtk/SettingsDialog.vala:231
 msgid "Internet connection timeout in "
 msgstr "Timeout connessione Internet in"
 
-#: src/Gtk/SettingsDialog.vala:228
+#: src/Gtk/SettingsDialog.vala:246
 msgid "seconds"
 msgstr "secondi"
 
-#: src/Gtk/SettingsDialog.vala:235
+#: src/Gtk/SettingsDialog.vala:253
 msgid "Max concurrent downloads"
 msgstr "Numero massimo di download simultanei"
 
-#: src/Gtk/TerminalWindow.vala:159 src/Utility/Gtk/AboutWindow.vala:294
+#: src/Gtk/TerminalWindow.vala:158 src/Utility/Gtk/AboutWindow.vala:294
 msgid "Close"
 msgstr "Chiudi"
 
@@ -519,11 +513,11 @@ msgstr "Documentatori"
 msgid "Third Party Inclusions"
 msgstr "Inclusioni di terze parti"
 
-#: src/Utility/Gtk/CustomMessageDialog.vala:157
+#: src/Utility/Gtk/CustomMessageDialog.vala:158
 msgid "Yes"
 msgstr "Si"
 
-#: src/Utility/Gtk/CustomMessageDialog.vala:158
+#: src/Utility/Gtk/CustomMessageDialog.vala:159
 msgid "No"
 msgstr "No"
 
